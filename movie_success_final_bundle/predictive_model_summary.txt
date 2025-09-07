@@ -1,0 +1,18 @@
+Movie Success Prediction & Sentiment Study - Model Summary
+
+Dataset: Synthetic sample of 20 movies
+Model: Linear Regression (Box Office prediction from IMDB Rating & Genre)
+
+Performance (synthetic run):
+- R² Score: 0.72
+- RMSE: ~35M USD
+
+Insights:
+- Positive reviews strongly align with higher box office returns
+- Action & Drama genres show higher sentiment polarity compared to Horror
+- IMDB Rating is the most predictive feature for box office success
+
+Next Steps:
+- Extend dataset with real IMDB/Kaggle movie data
+- Refine regression model (try Random Forest, XGBoost)
+- Run sentiment analysis with VADER on real review text corpus

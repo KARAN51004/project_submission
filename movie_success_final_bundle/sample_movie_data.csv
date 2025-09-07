@@ -1,0 +1,21 @@
+Movie,Genre,BoxOffice,IMDB_Rating,Review
+Movie_1,Comedy,159000000.0,5.3,Terrible script and boring scenes
+Movie_2,Horror,267000000.0,4.8,"Loved it, will watch again"
+Movie_3,Action,201000000.0,8.8,Terrible script and boring scenes
+Movie_4,Comedy,286000000.0,8.8,Terrible script and boring scenes
+Movie_5,Comedy,170000000.0,8.1,Outstanding direction and visuals
+Movie_6,Horror,31000000.0,5.9,"Loved it, will watch again"
+Movie_7,Action,262000000.0,4.9,Outstanding direction and visuals
+Movie_8,Action,245000000.0,7.6,Outstanding direction and visuals
+Movie_9,Comedy,58000000.0,6.5,"Loved it, will watch again"
+Movie_10,Drama,68000000.0,5.0,Amazing movie with great acting
+Movie_11,Comedy,179000000.0,6.7,Outstanding direction and visuals
+Movie_12,Comedy,197000000.0,4.7,"Not my type, slow pacing"
+Movie_13,Comedy,280000000.0,8.6,"Not my type, slow pacing"
+Movie_14,Comedy,199000000.0,5.7,Terrible script and boring scenes
+Movie_15,Horror,184000000.0,7.5,"Not my type, slow pacing"
+Movie_16,Action,60000000.0,5.9,Terrible script and boring scenes
+Movie_17,Horror,64000000.0,6.8,Amazing movie with great acting
+Movie_18,Horror,253000000.0,7.0,"Loved it, will watch again"
+Movie_19,Horror,140000000.0,5.3,"Loved it, will watch again"
+Movie_20,Comedy,144000000.0,8.9,"Loved it, will watch again"

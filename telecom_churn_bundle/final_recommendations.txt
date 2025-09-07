@@ -1,0 +1,24 @@
+
+Final recommendations 
+--------------------------------
+1. Prioritize 'At Risk' customers with a 3-tier playbook:
+   - Tier A (High risk, high value): Retention calls + special offers (e.g., bill credit)
+   - Tier B (Moderate risk): Personalized discounts, loyalty add-ons
+   - Tier C (Low value): Low-cost SMS/push offers
+
+2. Fast complaint resolution: Auto-assign a high-priority SLA for customers flagged by model.
+   - Follow-up within 24–48 hours. Track NPS/CSAT post-resolution.
+
+3. Recharge nudges & frictionless recharges:
+   - Use micro-incentives for low recharge frequency customers (cashback, bonus data).
+
+4. Win-back for Dormant users:
+   - Offer simple reactivation flow with a 1-click replan and small promo to return.
+
+5. Monitoring & governance:
+   - Retrain monthly; track model drift and feature distribution changes.
+   - Implement A/B tests for offers to measure incremental retention lift.
+   - Maintain a data pipeline that captures call logs, complaint timestamps, recharge history and monthly charges for regular scoring.
+
+6. KPIs to track:
+   - Churn rate (overall, by segment), retention rate post-intervention, cost per retained user, campaign ROI, complaint resolution time.
